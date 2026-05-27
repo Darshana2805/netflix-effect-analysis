@@ -91,7 +91,7 @@ This is a full end-to-end data science project covering every stage of the analy
 3. Download datasets via `kagglehub` (instructions in notebook)
 4. Run all cells in order
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](your-colab-link-here)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1Y4XkJ0H6Rz6U6asA9X8WtMADpVkU8q5U?usp=sharing)
 
 ---
 
